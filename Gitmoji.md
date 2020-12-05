@@ -1,4 +1,4 @@
-# ==================== Emojis ====================
+# === Emojis ===
 :tada: 初めてのコミット(Initial Commit)  
 :bookmark: バージョンタグ(Version Tag)  
 :sparkles: 新機能(New Feature)  
@@ -13,7 +13,7 @@
 :wastebasket: 削除(Removal)  
 :construction: WIP(Work In Progress)  
 
-# ==================== Format ====================
+# === Format ===
 :emoji: Subject  
 [Source](https://qiita.com/Jung0/items/0a9a7a97a2c17f92d3c5)
 
