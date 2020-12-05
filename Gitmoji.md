@@ -7,7 +7,7 @@
 :books: ドキュメント(Documentation)  
 :art: デザインUI/UX(Accessibility)  
 :horse: パフォーマンス(Performance)
-:wrench: ツール(Tooling)  
+:wrench: ツール(Tooling)    
 :rotating_light: テスト(Tests)  
 :hankey: 非推奨追加(Deprecation)  
 :wastebasket: 削除(Removal)  
