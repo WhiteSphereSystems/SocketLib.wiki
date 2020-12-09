@@ -22,10 +22,12 @@ interface ITcpSock{
 }
 
 class SocketInfo{
-    -WSADATA m_wsa_data
-    -SOCKET m_sock
-    -sockaddr_in m_mine
-    -sockaddr_in m_oppnent
+    -WSADATA wsadata
+    -SOCKET socket
+    -MySockaddr my_sockaddr
+    -Size   my_sockaddr_size
+    -OpponentSockaddr opponent_sockaddr
+    -Size   opponent_sockaddr_size
 }
 
 class UdpSock{
